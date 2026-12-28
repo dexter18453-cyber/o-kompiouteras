@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: o-kompiouteras
+    runtime: static
+    plan: free
+    buildCommand: echo "static site, no build"
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
