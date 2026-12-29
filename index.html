@@ -10,6 +10,9 @@
 <meta property="og:description" content="Αργός υπολογιστής; Ο Κομπιουτεράς τον ξυπνάει. Επίσκεψη στο σπίτι, κάθε μέρα 7/7, εργασία από 25€.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://o-kompiouteras.onrender.com/">
+<meta property="og:url" content="https://o-kompiouteras.onrender.com/">
+<meta name="robots" content="index,follow">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='black'/><text x='8' y='68' font-size='52' fill='%2300ff41' font-family='monospace'>&gt;_</text></svg>">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Ο Κομπιουτεράς","slogan":"Αργός υπολογιστής; Ο Κομπιουτεράς τον ξυπνάει.","description":"Τεχνικός υπολογιστών με επίσκεψη στο σπίτι σε Αθήνα και Πειραιά. Format, SSD, αναβαθμίσεις, WiFi, gaming setup.","telephone":"+306984154850","priceRange":"25€+","areaServed":[{"@type":"City","name":"Αθήνα"},{"@type":"City","name":"Πειραιάς"}],"openingHours":"Mo-Su 00:00-23:59","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Καθάρισμα και ταχύτητα υπολογιστή"},"price":"25","priceCurrency":"EUR"}]}
@@ -34,8 +37,18 @@ input,textarea,select{width:100%;background:#000;color:#d7ffe0;border:1px solid 
 label{color:#00ff41}button{cursor:pointer;border:0;font:inherit}
 footer{text-align:center;padding:28px;border-top:1px solid #00ff41;background:rgba(0,0,0,.92)}
 .callbar{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex}.callbar a{flex:1;text-align:center;padding:16px;font-weight:900;text-decoration:none}.callbar .c{background:#00ff41;color:#000}.callbar .w{background:#075e54;color:#fff}
-@media(max-width:640px){nav{display:none}.hero{padding:22px}}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:18px}.trust div{border:1px solid rgba(0,255,65,.5);background:rgba(0,15,4,.8);border-radius:12px;padding:16px}.trust b{color:#00ff41;font-size:20px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.step{border-left:3px solid #00ff41;background:rgba(0,15,4,.8);padding:18px;border-radius:0 12px 12px 0}.num{font-size:34px;color:#00ff41;font-weight:900}
+.chips{display:flex;flex-wrap:wrap;gap:9px}.chip{border:1px solid #00ff41;border-radius:999px;padding:7px 13px;color:#d7ffe0}
+details{border-bottom:1px solid rgba(0,255,65,.35);padding:14px 0}summary{cursor:pointer;color:#fff;font-weight:700}details p{margin:10px 0 0}
+.card{transition:transform .18s,box-shadow .18s}.card:hover{transform:translateY(-4px);box-shadow:0 0 24px rgba(0,255,65,.35)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:640px){nav{display:none}.hero{padding:22px}.btn{display:block;text-align:center;margin:10px 0}header .btn{margin:0;padding:11px 14px}.wrap{padding-bottom:110px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#rain{display:none}.card{transition:none}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Έρχεσαι σπίτι;","acceptedAnswer":{"@type":"Answer","text":"Ναι, επίσκεψη στο σπίτι σε Αθήνα και Πειραιά, κάθε μέρα 7/7."}},{"@type":"Question","name":"Πόσο κοστίζει τεχνικός υπολογιστών;","acceptedAnswer":{"@type":"Answer","text":"Η εργασία ξεκινά από 25€. Η τελική τιμή συμφωνείται πριν ξεκινήσει η εργασία."}},{"@type":"Question","name":"Θα χάσω τα αρχεία μου στο format;","acceptedAnswer":{"@type":"Answer","text":"Πρώτα ελέγχουμε μαζί τι θέλεις να κρατήσεις και γίνεται μεταφορά όπου είναι δυνατό."}}]}
+</script>
 </head>
 <body>
 <canvas id="rain"></canvas>
@@ -48,6 +61,9 @@ footer{text-align:center;padding:28px;border-top:1px solid #00ff41;background:rg
 <span class="badge">Κάθε μέρα 7/7</span><span class="badge">Εργασία από 25€</span><span class="badge">Αθήνα &amp; Πειραιάς</span>
 <div><a class="btn" href="tel:+306984154850">Κάλεσέ με τώρα</a><a class="btn alt" href="https://wa.me/306984154850?text=%CE%93%CE%B5%CE%B9%CE%B1%20%CF%83%CE%B1%CF%82%2C%20%CF%87%CF%81%CE%B5%CE%B9%CE%AC%CE%B6%CE%BF%CE%BC%CE%B1%CE%B9%20%CF%84%CE%B5%CF%87%CE%BD%CE%B9%CE%BA%CF%8C%20%CF%85%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CF%8E%CE%BD.">WhatsApp</a><a class="btn alt" href="viber://chat?number=%2B306984154850">Viber</a></div>
 </section>
+<div class="trust"><div><b>Τιμή πριν ξεκινήσουμε</b><br>Χωρίς έκπληξη στο τέλος.</div><div><b>Μπροστά σου</b><br>Βλέπεις τι γίνεται στον υπολογιστή σου.</div><div><b>Αρχεία με προσοχή</b><br>Πρώτα έλεγχος, μετά format ή αλλαγή δίσκου.</div><div><b>Κάθε μέρα 7/7</b><br>Αθήνα &amp; Πειραιάς, επίσκεψη στο σπίτι.</div></div>
+<h2>&gt;_ Πώς δουλεύει</h2>
+<div class="steps"><div class="step"><div class="num">1</div><h3>Με καλείς</h3><p>Μου λες περιοχή και πρόβλημα στο 6984154850.</p></div><div class="step"><div class="num">2</div><h3>Συμφωνούμε τιμή</h3><p>Σου λέω κόστος εργασίας και μετακίνησης πριν έρθω.</p></div><div class="step"><div class="num">3</div><h3>Το φτιάχνω σπίτι σου</h3><p>Έλεγχος, επισκευή και δοκιμή μαζί πριν φύγω.</p></div></div>
 
 <h2 id="services">&gt;_ Υπηρεσίες</h2>
 <div class="grid">
@@ -63,14 +79,16 @@ footer{text-align:center;padding:28px;border-top:1px solid #00ff41;background:rg
 <div class="areas"><p><strong>Εργασία από 25€.</strong> Η τελική τιμή συμφωνείται πριν ξεκινήσουμε. Ανταλλακτικά μόνο αν χρειαστούν και μόνο με τη συμφωνία σου. Μετακίνηση ανάλογα με την απόσταση, συμφωνημένη από πριν στο τηλέφωνο.</p></div>
 
 <h2 id="areas">&gt;_ Περιοχές</h2>
-<div class="areas"><p>Αθήνα, Πειραιάς, Νίκαια, Κερατσίνι, Πέραμα, Κορυδαλλός, Αγία Βαρβάρα, Αιγάλεω, Χαϊδάρι, Περιστέρι, Καλλιθέα, Νέα Σμύρνη, Γλυφάδα και γύρω περιοχές. Για πιο μακριά, ρώτα με στο τηλέφωνο.</p></div>
+<div class="areas"><div class="chips"><span class="chip">Αθήνα</span><span class="chip">Πειραιάς</span><span class="chip">Νίκαια</span><span class="chip">Κερατσίνι</span><span class="chip">Πέραμα</span><span class="chip">Κορυδαλλός</span><span class="chip">Αγία Βαρβάρα</span><span class="chip">Αιγάλεω</span><span class="chip">Χαϊδάρι</span><span class="chip">Περιστέρι</span><span class="chip">Καλλιθέα</span><span class="chip">Νέα Σμύρνη</span><span class="chip">Γλυφάδα</span><span class="chip">Μοσχάτο</span><span class="chip">Ταύρος</span><span class="chip">Ίλιον</span><span class="chip">Πετρούπολη</span></div><p>Και γύρω περιοχές. Για πιο μακριά, ρώτα με στο τηλέφωνο — μετακίνηση συμφωνημένη από πριν.</p></div>
 
 <h2>&gt;_ Συχνές ερωτήσεις</h2>
 <div class="faq">
-<p><strong>Έρχεσαι σπίτι;</strong><br>Ναι, επίσκεψη στο σπίτι σε Αθήνα και Πειραιά.</p>
-<p><strong>Πότε είσαι διαθέσιμος;</strong><br>Κάθε μέρα, 7 στα 7. Κάλεσε στο 6984154850.</p>
-<p><strong>Θα χάσω τα αρχεία μου στο format;</strong><br>Πρώτα ελέγχουμε μαζί τι θέλεις να κρατήσεις και κάνουμε μεταφορά όπου γίνεται.</p>
-<p><strong>Πόσο κοστίζει;</strong><br>Από 25€. Σου λέω τιμή πριν ξεκινήσω, χωρίς έκπληξη στο τέλος.</p>
+<details open><summary>Έρχεσαι σπίτι;</summary><p>Ναι, επίσκεψη στο σπίτι σε Αθήνα και Πειραιά.</p></details>
+<details><summary>Πότε είσαι διαθέσιμος;</summary><p>Κάθε μέρα, 7 στα 7. Κάλεσε στο 6984154850.</p></details>
+<details><summary>Θα χάσω τα αρχεία μου στο format;</summary><p>Πρώτα ελέγχουμε μαζί τι θέλεις να κρατήσεις και κάνουμε μεταφορά όπου γίνεται.</p></details>
+<details><summary>Πόσο κοστίζει;</summary><p>Από 25€. Σου λέω τιμή πριν ξεκινήσω, χωρίς έκπληξη στο τέλος.</p></details>
+<details><summary>Αξίζει SSD σε παλιό υπολογιστή;</summary><p>Συνήθως ναι: είναι η πιο φτηνή αναβάθμιση που κάνει παλιό PC/laptop να ανοίγει και να δουλεύει πολύ πιο γρήγορα.</p></details>
+<details><summary>Φτιάχνεις gaming / χειριστήρια / emulators;</summary><p>Ναι, setup χειριστηρίων, emulators και ρυθμίσεις παιχνιδιών στο σπίτι.</p></details>
 </div>
 
 <h2 id="contact">&gt;_ Στείλε μου το πρόβλημα</h2>
@@ -85,11 +103,11 @@ footer{text-align:center;padding:28px;border-top:1px solid #00ff41;background:rg
 </div>
 </main>
 <footer>&gt;_ Ο Κομπιουτεράς — Τεχνικός Υπολογιστών Αθήνα &amp; Πειραιάς<br>Κάθε μέρα 7/7 · <a href="tel:+306984154850" style="color:#00ff41">6984154850</a></footer>
-<div class="callbar"><a class="c" href="tel:+306984154850">☎ Κλήση</a><a class="w" href="https://wa.me/306984154850">WhatsApp</a></div>
+<div class="callbar"><a class="c" href="tel:+306984154850">☎ Κλήση</a><a class="w" href="https://wa.me/306984154850">WhatsApp</a><a href="viber://chat?number=%2B306984154850" style="background:#59267c;color:#fff">Viber</a></div>
 <script>
 const c=document.getElementById('rain'),x=c.getContext('2d');let w,h,cols,drops;
 function size(){w=c.width=innerWidth;h=c.height=innerHeight;cols=Math.floor(w/18);drops=Array(cols).fill(0)}size();addEventListener('resize',size);
-setInterval(()=>{x.fillStyle='rgba(0,0,0,.08)';x.fillRect(0,0,w,h);x.fillStyle='#00ff41';x.font='16px monospace';for(let i=0;i<cols;i++){const ch='01<>_ABCDEF'[Math.floor(Math.random()*11)];x.fillText(ch,i*18,drops[i]*18);if(drops[i]*18>h&&Math.random()>.976)drops[i]=0;drops[i]++}},55);
+let rainTimer=setInterval(draw,55);function draw(){x.fillStyle='rgba(0,0,0,.08)';x.fillRect(0,0,w,h);x.fillStyle='#00ff41';x.font='16px monospace';for(let i=0;i<cols;i++){const ch='01<>_ABCDEF'[Math.floor(Math.random()*11)];x.fillText(ch,i*18,drops[i]*18);if(drops[i]*18>h&&Math.random()>.976)drops[i]=0;drops[i]++}}document.addEventListener('visibilitychange',()=>{if(document.hidden){clearInterval(rainTimer)}else{rainTimer=setInterval(draw,55)}});if(matchMedia('(prefers-reduced-motion: reduce)').matches)clearInterval(rainTimer);
 function text(){return 'Γεια σας, είμαι '+(name.value||'')+' από '+(area.value||'')+'. Πρόβλημα: '+(msg.value||'')}
 function sendSms(){location.href='sms:+306984154850?&body='+encodeURIComponent(text())}
 function sendWa(){location.href='https://wa.me/306984154850?text='+encodeURIComponent(text())}
